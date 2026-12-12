@@ -38,7 +38,7 @@
 - 🛠️ Working with technologies including PHP, Laravel, MySQL, JavaScript, and Python.
 - 🌱 Exploring different languages and approaches through hands-on projects.
 - 🌐 Portfolio: [zaidath-portfolio.netlify.app](https://zaidath-portfolio.netlify.app/)
-- 💠 Current featured work: [MHT Website](https://mht-7ac.pages.dev/) — a project I am currently building and especially proud to showcase.
+- 💠 Current featured work: [MHT Website](https://mht-7ac.pages.dev/) ; a project I am currently building and especially proud to showcase.
 
 ## 🧰 Technologies & Tools
 
