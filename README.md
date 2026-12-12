@@ -6,7 +6,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:172554,100:2563eb&height=210&section=header&text=Zaid%20Ath&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Development%20%7C%20Building%20Useful%20Things&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:0891b2,100:0f766e&height=210&section=header&text=Zaid%20Ath&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Development%20%7C%20Building%20Useful%20Things&descAlignY=58&descSize=16"
     width="100%"
     alt="Zaid Ath — Full-Stack Web Development"
   />
@@ -14,10 +14,10 @@
 
 <div align="center">
   <a href="https://zaidath-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" />
   </a>
   <a href="https://github.com/zaidaithammou">
-    <img src="https://img.shields.io/badge/GitHub-@zaidaithammou-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-@zaidaithammou-164e63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
 </div>
 
@@ -38,6 +38,7 @@
 - 🛠️ Working with technologies including PHP, Laravel, MySQL, JavaScript, and Python.
 - 🌱 Exploring different languages and approaches through hands-on projects.
 - 🌐 Portfolio: [zaidath-portfolio.netlify.app](https://zaidath-portfolio.netlify.app/)
+- 💠 Current featured work: [MHT Website](https://mht-7ac.pages.dev/) — a project I am currently building and especially proud to showcase.
 
 ## 🧰 Technologies & Tools
 
@@ -88,7 +89,7 @@
 
 <p align="center">
   <a href="https://github.com/zaidaithammou?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-All%20Repositories-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+    <img src="https://img.shields.io/badge/Explore-All%20Repositories-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
   </a>
 </p>
 
@@ -96,12 +97,12 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=zaidaithammou&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=zaidaithammou&show_icons=true&hide_border=true&bg_color=0F172A&title_color=67E8F9&text_color=CFFAFE&icon_color=2DD4BF&rank_icon=github"
     height="165"
     alt="Zaid's GitHub statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidaithammou&layout=compact&hide_border=true&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidaithammou&layout=compact&hide_border=true&bg_color=0F172A&title_color=67E8F9&text_color=CFFAFE"
     height="165"
     alt="Most used programming languages"
   />
@@ -109,7 +110,7 @@
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=zaidaithammou&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=zaidaithammou&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=2DD4BF&currStreakLabel=67E8F9&sideNums=CFFAFE&currStreakNum=E0F2FE&sideLabels=67E8F9&dates=94A3B8"
     alt="GitHub contribution streak"
   />
 </div>
@@ -125,7 +126,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,55:172554,100:0f172a&height=100&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:0891b2,100:06b6d4&height=100&section=footer"
     width="100%"
     alt=""
   />
