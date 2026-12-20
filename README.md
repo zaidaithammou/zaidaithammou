@@ -80,7 +80,7 @@
       <p><sub>C# · Desktop Development</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zaidaithammou/snake-rust-adaptation">🐍 Snake — Rust Adaptation</a></h3>
+      <h3><a href="https://github.com/zaidaithammou/snake-rust-adaptation">🐍 Snake : Rust Adaptation</a></h3>
       <p>A recreation of the classic Snake game, built in Rust as a small exploration of game logic and programming fundamentals.</p>
       <p><sub>Rust</sub></p>
     </td>
