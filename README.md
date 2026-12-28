@@ -186,7 +186,7 @@
     <img src="https://img.shields.io/badge/Portfolio-zaidath--portfolio.netlify.app-164e63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </div>
-
+<br>
 <p align="center">
   Open to opportunities, collaborations, and interesting projects.
   The best way to reach me is through the links above.
