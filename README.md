@@ -6,7 +6,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:0891b2,100:0f766e&height=210&section=header&text=Zaid%20Ath&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Development%20%7C%20Rabat%2C%20Morocco&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:0891b2,100:0f766e&height=210&section=header&text=Zaid%20Ath&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Development&descAlignY=58&descSize=16"
     width="100%"
     alt="Zaid Ath, Full-Stack Web Development, Rabat Morocco"
   />
@@ -15,9 +15,6 @@
 <div align="center">
   <a href="https://zaidath-portfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" />
-  </a>
-  <a href="https://github.com/zaidaithammou">
-    <img src="https://img.shields.io/badge/GitHub-@zaidaithammou-164e63?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
 </div>
 
@@ -45,38 +42,50 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/zaidaithammou/games-widget">🎮 Games Widget</a></h3>
-      <p>A lightweight Windows desktop companion for organizing and launching installed PC games. Built with Electron.</p>
-      <p><sub>JavaScript · Electron</sub></p>
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/games-widget">🎮 Games Widget</a></h3>
+        <p>A lightweight Windows desktop companion for organizing and launching installed PC games. Built with Electron.</p>
+        <p><sub>JavaScript · Electron</sub></p>
+      </div>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/zaidaithammou/website-stability-tester">🌐 Website Stability Tester</a></h3>
-      <p>A web app for checking website connectivity and monitoring uptime stability, built with Flask and vanilla JavaScript.</p>
-      <p><sub>Python · Flask · JavaScript</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/zaidaithammou/ea-fc-kit-layer-generator">🎨 EA FC Kit Layer Generator</a></h3>
-      <p>A Python processing pipeline that converts flat 2D graphics into normal maps and related texture assets for sports-game modding.</p>
-      <p><sub>Python · Image Processing</sub></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/zaidaithammou/minifaces-creator">🖼️ Minifaces Creator</a></h3>
-      <p>A Python utility for batch-processing player miniface images, cleaning assets, and removing backgrounds.</p>
-      <p><sub>Python · Automation · Image Processing</sub></p>
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/website-stability-tester">🌐 Website Stability Tester</a></h3>
+        <p>A web app for checking website connectivity and monitoring uptime stability, built with Flask and vanilla JavaScript.</p>
+        <p><sub>Python · Flask · JavaScript</sub></p>
+      </div>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/zaidaithammou/screen-clipper">✂️ Screen Clipper</a></h3>
-      <p>A lightweight desktop utility for capturing screen regions and recording screen content.</p>
-      <p><sub>C# · Desktop Development</sub></p>
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/ea-fc-kit-layer-generator">🎨 EA FC Kit Layer Generator</a></h3>
+        <p>A Python processing pipeline that converts flat 2D graphics into normal maps and related texture assets for sports-game modding.</p>
+        <p><sub>Python · Image Processing</sub></p>
+      </div>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/zaidaithammou/snake-rust-adaptation">🐍 Snake : Rust Adaptation</a></h3>
-      <p>A recreation of the classic Snake game, built in Rust as a small exploration of game logic and programming fundamentals.</p>
-      <p><sub>Rust</sub></p>
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/minifaces-creator">🖼️ Minifaces Creator</a></h3>
+        <p>A Python utility for batch-processing player miniface images, cleaning assets, and removing backgrounds.</p>
+        <p><sub>Python · Automation · Image Processing</sub></p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/screen-clipper">✂️ Screen Clipper</a></h3>
+        <p>A lightweight desktop utility for capturing screen regions and recording screen content.</p>
+        <p><sub>C# · Desktop Development</sub></p>
+      </div>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/snake-rust-adaptation">🐍 Snake : Rust Adaptation</a></h3>
+        <p>A recreation of the classic Snake game, built in Rust as a small exploration of game logic and programming fundamentals.</p>
+        <p><sub>Rust</sub></p>
+      </div>
     </td>
   </tr>
 </table>
@@ -112,8 +121,7 @@
 
 ## 🚧 Currently Building
 
-- 🏗️ **[MHT Website](https://mht-7ac.pages.dev/)** · my current flagship project, a site I'm designing and developing end to end.
-- More experiments in progress across Laravel, Electron, and Python tooling.
+- 🏗️ **[MHT Website](https://mht-7ac.pages.dev/)** · a price-tracking platform for Moroccan PC hardware. It monitors 20+ local retailers and marketplaces, detects price drops and restocks, and will send personalized Discord alerts.
 
 <!-- Co-founder / venture projects: intentionally left empty for now. -->
 
