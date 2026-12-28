@@ -44,36 +44,36 @@
 
 <table>
   <tr>
-    <td width="50%" valign="middle" align="center">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/games-widget">🎮 Games Widget</a></h3>
       <p>A lightweight Windows desktop companion for organizing and launching installed PC games. Built with Electron.</p>
       <p><sub>JavaScript · Electron</sub></p>
     </td>
-    <td width="50%" valign="middle" align="center">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/website-stability-tester">🌐 Website Stability Tester</a></h3>
       <p>A web app for checking website connectivity and monitoring uptime stability, built with Flask and vanilla JavaScript.</p>
       <p><sub>Python · Flask · JavaScript</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle" align="center">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/ea-fc-kit-layer-generator">🎨 EA FC Kit Layer Generator</a></h3>
       <p>A Python processing pipeline that converts flat 2D graphics into normal maps and related texture assets for sports-game modding.</p>
       <p><sub>Python · Image Processing</sub></p>
     </td>
-    <td width="50%" valign="middle" align="center">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/minifaces-creator">🖼️ Minifaces Creator</a></h3>
       <p>A Python utility for batch-processing player miniface images, cleaning assets, and removing backgrounds.</p>
       <p><sub>Python · Automation · Image Processing</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle" align="center">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/screen-clipper">✂️ Screen Clipper</a></h3>
       <p>A lightweight desktop utility for capturing screen regions and recording screen content.</p>
       <p><sub>C# · Desktop Development</sub></p>
     </td>
-    <td width="50%" valign="middle" align="center">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/snake-rust-adaptation">🐍 Snake : Rust Adaptation</a></h3>
       <p>A recreation of the classic Snake game, built in Rust as a small exploration of game logic and programming fundamentals.</p>
       <p><sub>Rust</sub></p>
