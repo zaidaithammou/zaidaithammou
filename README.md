@@ -21,10 +21,10 @@
   </a>
 </div>
 
-<h2 align="center">Hey, I'm Zaid 👋</h2>
+<h2 align="center">Hey, I'm Zaid Ath 👋</h2>
 
 <p align="center">
-  <strong>Zaid Ath</strong> · Rabat, Morocco · Full-stack web development student at
+  <strong>📍</strong> · Rabat, Morocco · Full-stack web development student at
   <strong>NTIC Rabat</strong><br>
   Building practical applications, desktop utilities, and automation tools.
 </p>
@@ -40,46 +40,40 @@
 - 💼 Previously worked as a sales specialist at Bell and Nespresso.
 - 💠 Current featured work: [MHT Website](https://mht-7ac.pages.dev/), a project I'm building and proud to showcase.
 
-## 🧰 Technologies & Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,python,flask,electron,cs,rust,git,github,vscode&perline=7" alt="Technologies and tools" />
-</div>
-
 ## 🚀 Featured Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/games-widget">🎮 Games Widget</a></h3>
       <p>A lightweight Windows desktop companion for organizing and launching installed PC games. Built with Electron.</p>
       <p><sub>JavaScript · Electron</sub></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/website-stability-tester">🌐 Website Stability Tester</a></h3>
       <p>A web app for checking website connectivity and monitoring uptime stability, built with Flask and vanilla JavaScript.</p>
       <p><sub>Python · Flask · JavaScript</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/ea-fc-kit-layer-generator">🎨 EA FC Kit Layer Generator</a></h3>
       <p>A Python processing pipeline that converts flat 2D graphics into normal maps and related texture assets for sports-game modding.</p>
       <p><sub>Python · Image Processing</sub></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/minifaces-creator">🖼️ Minifaces Creator</a></h3>
       <p>A Python utility for batch-processing player miniface images, cleaning assets, and removing backgrounds.</p>
       <p><sub>Python · Automation · Image Processing</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/screen-clipper">✂️ Screen Clipper</a></h3>
       <p>A lightweight desktop utility for capturing screen regions and recording screen content.</p>
       <p><sub>C# · Desktop Development</sub></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <h3><a href="https://github.com/zaidaithammou/snake-rust-adaptation">🐍 Snake : Rust Adaptation</a></h3>
       <p>A recreation of the classic Snake game, built in Rust as a small exploration of game logic and programming fundamentals.</p>
       <p><sub>Rust</sub></p>
@@ -123,28 +117,6 @@
 
 <!-- Co-founder / venture projects: intentionally left empty for now. -->
 
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=zaidaithammou&show_icons=true&hide_border=true&bg_color=0F172A&title_color=67E8F9&text_color=CFFAFE&icon_color=2DD4BF&rank_icon=github"
-    height="165"
-    alt="Zaid's GitHub statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidaithammou&layout=compact&hide_border=true&bg_color=0F172A&title_color=67E8F9&text_color=CFFAFE"
-    height="165"
-    alt="Most used programming languages"
-  />
-</div>
-
-<div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=zaidaithammou&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=2DD4BF&currStreakLabel=67E8F9&sideNums=CFFAFE&currStreakNum=E0F2FE&sideLabels=67E8F9&dates=94A3B8"
-    alt="GitHub contribution streak"
-  />
-</div>
-
 ## 📈 GitHub Activity
 
 <div align="center">
@@ -156,8 +128,8 @@
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/api?username=zaidaithammou&bg_color=0F172A&color=22d3ee&line=2dd4bf&point=67e8f9&area=true&area_color=0f766e&hide_border=true"
-    alt="GitHub activity graph"
+    src="https://raw.githubusercontent.com/zaidaithammou/zaidaithammou/output/dist/github-contrib.svg"
+    alt="GitHub contribution snake"
   />
 </div>
 
