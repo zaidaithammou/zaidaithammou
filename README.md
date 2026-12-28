@@ -21,7 +21,7 @@
 <h2 align="center">Hey, I'm Zaid Ath 👋</h2>
 
 <p align="center">
-  <strong>📍</strong> · Rabat, Morocco · Full-stack web development student at
+  <strong>📍</strong> Rabat, Morocco · Full-stack web development student at
   <strong>NTIC Rabat</strong><br>
   Building practical applications, desktop utilities, and automation tools.
 </p>
