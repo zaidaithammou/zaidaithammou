@@ -117,12 +117,41 @@
 
 <!-- Co-founder / venture projects: intentionally left empty for now. -->
 
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=zaidaithammou&show_icons=true&hide_border=true&bg_color=0F172A&title_color=67E8F9&text_color=CFFAFE&icon_color=2DD4BF&rank_icon=github"
+    height="165"
+    alt="Zaid's GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidaithammou&layout=compact&hide_border=true&bg_color=0F172A&title_color=67E8F9&text_color=CFFAFE"
+    height="165"
+    alt="Most used programming languages"
+  />
+</div>
+
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=zaidaithammou&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=2DD4BF&currStreakLabel=67E8F9&sideNums=CFFAFE&currStreakNum=E0F2FE&sideLabels=67E8F9&dates=94A3B8"
+    alt="GitHub contribution streak"
+  />
+</div>
+
 ## 📈 GitHub Activity
 
 <div align="center">
   <img
     src="https://komarev.com/ghpvc/?username=zaidaithammou&color=22D3EE&style=flat-square&label=PROFILE+VIEWS&labelColor=0F172A"
     alt="Profile views"
+  />
+</div>
+
+<div align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/api?username=zaidaithammou&bg_color=0F172A&color=22d3ee&line=2dd4bf&point=67e8f9&area=true&area_color=0f766e&hide_border=true"
+    alt="GitHub activity graph"
   />
 </div>
 
