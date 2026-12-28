@@ -157,7 +157,7 @@
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/zaidaithammou/zaidaithammou/output/dist/github-contrib.svg"
+    src="https://raw.githubusercontent.com/zaidaithammou/zaidaithammou/output/github-contrib.svg"
     alt="GitHub contribution snake"
   />
 </div>
