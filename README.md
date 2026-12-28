@@ -142,7 +142,7 @@
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=zaidaithammou&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=2DD4BF&currStreakLabel=67E8F9&sideNums=CFFAFE&currStreakNum=E0F2FE&sideLabels=67E8F9&dates=94A3B8"
+    src="https://streak-stats.demolab.com?user=zaidaithammou&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=2DD4BF&currStreakLabel=67E8F9&sideNums=CFFAFE&currStreakNum=E0F2FE&sideLabels=67E8F9&dates=94A3B8&card_width=340&card_height=200"
     alt="GitHub contribution streak"
   />
 </div>
