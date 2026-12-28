@@ -6,9 +6,9 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:0891b2,100:0f766e&height=210&section=header&text=Zaid%20Ath&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Development%20%7C%20Building%20Useful%20Things&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:0891b2,100:0f766e&height=210&section=header&text=Zaid%20Ath&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Development%20%7C%20Rabat%2C%20Morocco&descAlignY=58&descSize=16"
     width="100%"
-    alt="Zaid Ath — Full-Stack Web Development"
+    alt="Zaid Ath, Full-Stack Web Development, Rabat Morocco"
   />
 </div>
 
@@ -24,9 +24,9 @@
 <h2 align="center">Hey, I'm Zaid 👋</h2>
 
 <p align="center">
-  Full-stack web development student at <strong>NTIC Rabat</strong>, based in Rabat, Morocco.
-  I enjoy building practical applications, desktop utilities, automation tools, and projects
-  that turn ideas into something people can use.
+  <strong>Zaid Ath</strong> · Rabat, Morocco · Full-stack web development student at
+  <strong>NTIC Rabat</strong><br>
+  Building practical applications, desktop utilities, and automation tools.
 </p>
 
 ---
@@ -35,10 +35,10 @@
 
 - 🎓 Studying full-stack web development at NTIC Rabat.
 - 🧩 Interested in web applications, desktop software, automation, and game-related tools.
-- 🛠️ Working with technologies including PHP, Laravel, MySQL, JavaScript, and Python.
-- 🌱 Exploring different languages and approaches through hands-on projects.
-- 🌐 Portfolio: [zaidath-portfolio.netlify.app](https://zaidath-portfolio.netlify.app/)
-- 💠 Current featured work: [MHT Website](https://mht-7ac.pages.dev/) ; a project I am currently building and especially proud to showcase.
+- 🛠️ Working with PHP, Laravel, MySQL, JavaScript, Python, and Rust.
+- 🌱 Learning by shipping: every project here is something I built end to end.
+- 💼 Previously worked as a sales specialist at Bell and Nespresso.
+- 💠 Current featured work: [MHT Website](https://mht-7ac.pages.dev/), a project I'm building and proud to showcase.
 
 ## 🧰 Technologies & Tools
 
@@ -93,6 +93,36 @@
   </a>
 </p>
 
+## 🖼️ Showcase
+
+<div align="center">
+  <a href="https://mht-7ac.pages.dev/">
+    <img src="https://img.shields.io/badge/MHT%20Website-Live%20Demo-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MHT Website live demo" />
+  </a>
+  <a href="https://zaidath-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-All%20Projects-164e63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/zaidaithammou/games-widget">
+    <img src="https://img.shields.io/badge/Games%20Widget-Electron%20App-2DD4BF?style=for-the-badge&logo=electron&logoColor=white" alt="Games Widget" />
+  </a>
+  <a href="https://github.com/zaidaithammou/website-stability-tester">
+    <img src="https://img.shields.io/badge/Stability%20Tester-Flask%20%2B%20JS-0891b2?style=for-the-badge&logo=flask&logoColor=white" alt="Website Stability Tester" />
+  </a>
+  <a href="https://github.com/zaidaithammou/ea-fc-kit-layer-generator">
+    <img src="https://img.shields.io/badge/Kit%20Generator-Python%20Pipeline-F59E0B?style=for-the-badge&logo=python&logoColor=white" alt="EA FC Kit Layer Generator" />
+  </a>
+  <a href="https://github.com/zaidaithammou/minifaces-creator">
+    <img src="https://img.shields.io/badge/Minifaces%20Creator-Asset%20Automation-8B5CF6?style=for-the-badge&logo=python&logoColor=white" alt="Minifaces Creator" />
+  </a>
+</div>
+
+## 🚧 Currently Building
+
+- 🏗️ **[MHT Website](https://mht-7ac.pages.dev/)** · my current flagship project, a site I'm designing and developing end to end.
+- More experiments in progress across Laravel, Electron, and Python tooling.
+
+<!-- Co-founder / venture projects: intentionally left empty for now. -->
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -115,13 +145,50 @@
   />
 </div>
 
----
+## 📈 GitHub Activity
 
 <div align="center">
-  <p><strong>Thanks for stopping by!</strong></p>
-  <p>Feel free to explore my repositories and see what I'm building.</p>
-  <a href="https://zaidath-portfolio.netlify.app/">Portfolio</a> ·
-  <a href="https://github.com/zaidaithammou">GitHub</a>
+  <img
+    src="https://komarev.com/ghpvc/?username=zaidaithammou&color=22D3EE&style=flat-square&label=PROFILE+VIEWS&labelColor=0F172A"
+    alt="Profile views"
+  />
+</div>
+
+<div align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/api?username=zaidaithammou&bg_color=0F172A&color=22d3ee&line=2dd4bf&point=67e8f9&area=true&area_color=0f766e&hide_border=true"
+    alt="GitHub activity graph"
+  />
+</div>
+
+## 🤝 Connect with Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/zaid-ath/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/zaid_ath/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:zaid.aithammou@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://zaidath-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-zaidath--portfolio.netlify.app-164e63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</div>
+
+<p align="center">
+  Open to opportunities, collaborations, and interesting projects.
+  The best way to reach me is through the links above.
+</p>
+
+## 🏆 Achievements
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Pair%20Extraordinaire-x2-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Pair Extraordinaire x2" />
+  <img src="https://img.shields.io/badge/Pull%20Shark-x2-2DD4BF?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark x2" />
+  <img src="https://img.shields.io/badge/YOLO-Unlocked-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
 </div>
 
 <div align="center">
