@@ -20,6 +20,9 @@ jobs:
           outputs: |
             dist/github-contrib.svg
 
+      - name: Remove progress bars from SVG
+        run: sed -i '/<rect class="u u[0-9]"/d' dist/github-contrib.svg
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
         with:
