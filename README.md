@@ -41,6 +41,15 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top" align="center">
+      <div style="display:flex;flex-direction:column;justify-content:space-between;min-height:150px;text-align:center;padding:8px 24px">
+        <h3><a href="https://mht-7ac.pages.dev/">🏷️ MHT · Moroccan Hardware Price Tracker</a></h3>
+        <p>A price-tracking platform for Moroccan PC hardware. It monitors 20+ local retailers and marketplaces, detects price drops and restocks, and will send personalized Discord alerts.</p>
+        <p><sub>Cloudflare Pages · Workers · Neon PostgreSQL · <a href="https://mht-7ac.pages.dev/">Live demo</a> · <a href="https://github.com/zaidaithammou/MHT-FrontEnd">Source</a></sub></p>
+      </div>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
         <h3><a href="https://github.com/zaidaithammou/games-widget">🎮 Games Widget</a></h3>
@@ -96,32 +105,9 @@
   </a>
 </p>
 
-## 🖼️ Showcase
-
-<div align="center">
-  <a href="https://mht-7ac.pages.dev/">
-    <img src="https://img.shields.io/badge/MHT%20Website-Live%20Demo-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MHT Website live demo" />
-  </a>
-  <a href="https://zaidath-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-All%20Projects-164e63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/zaidaithammou/games-widget">
-    <img src="https://img.shields.io/badge/Games%20Widget-Electron%20App-2DD4BF?style=for-the-badge&logo=electron&logoColor=white" alt="Games Widget" />
-  </a>
-  <a href="https://github.com/zaidaithammou/website-stability-tester">
-    <img src="https://img.shields.io/badge/Stability%20Tester-Flask%20%2B%20JS-0891b2?style=for-the-badge&logo=flask&logoColor=white" alt="Website Stability Tester" />
-  </a>
-  <a href="https://github.com/zaidaithammou/ea-fc-kit-layer-generator">
-    <img src="https://img.shields.io/badge/Kit%20Generator-Python%20Pipeline-F59E0B?style=for-the-badge&logo=python&logoColor=white" alt="EA FC Kit Layer Generator" />
-  </a>
-  <a href="https://github.com/zaidaithammou/minifaces-creator">
-    <img src="https://img.shields.io/badge/Minifaces%20Creator-Asset%20Automation-8B5CF6?style=for-the-badge&logo=python&logoColor=white" alt="Minifaces Creator" />
-  </a>
-</div>
-
 ## 🚧 Currently Building
 
-- 🏗️ **[MHT Website](https://mht-7ac.pages.dev/)** · a price-tracking platform for Moroccan PC hardware. It monitors 20+ local retailers and marketplaces, detects price drops and restocks, and will send personalized Discord alerts.
+- 🏗️ **[MHT Website](https://mht-7ac.pages.dev/)** · under active development. Discord alerts and new retailer integrations are in progress.
 
 <!-- Co-founder / venture projects: intentionally left empty for now. -->
 
