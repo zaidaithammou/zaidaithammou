@@ -44,8 +44,8 @@
     <td colspan="2" valign="top" align="center">
       <div style="display:flex;flex-direction:column;justify-content:space-between;min-height:150px;text-align:center;padding:8px 24px">
         <h3><a href="https://mht-7ac.pages.dev/">🏷️ MHT · Moroccan Hardware Price Tracker</a></h3>
-        <p>A price-tracking platform for Moroccan PC hardware. It monitors 20+ local retailers and marketplaces, detects price drops and restocks, and will send personalized Discord alerts.</p>
-        <p><sub>Cloudflare Pages · Workers · Neon PostgreSQL · <a href="https://mht-7ac.pages.dev/">Live demo</a> · <a href="https://github.com/zaidaithammou/MHT-FrontEnd">Source</a></sub></p>
+        <p>A storefront and price tracker for Moroccan PC hardware. It browses live prices across 20+ local retailers and marketplaces, with deal feeds, a PC builder, and upcoming personalized Discord alerts.</p>
+        <p><sub>Cloudflare Pages · Workers · Neon PostgreSQL · <a href="https://mht-7ac.pages.dev/">Live demo</a> · <a href="https://github.com/zaidaithammou/MHT-Moroccan-Hardaware-Tracker-FrontEnd">Source</a></sub></p>
       </div>
     </td>
   </tr>
@@ -93,6 +93,22 @@
       <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
         <h3><a href="https://github.com/zaidaithammou/snake-rust-adaptation">🐍 Snake : Rust Adaptation</a></h3>
         <p>A recreation of the classic Snake game, built in Rust as a small exploration of game logic and programming fundamentals.</p>
+        <p><sub>Rust</sub></p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/Z-Pulse">⚡ Z Pulse</a></h3>
+        <p>A fully local AI coding agent: Qwen2.5-Coder-7B on llama.cpp with a hardened Python agent loop, guarded file and shell tools, evidence tracking, and a packaged Windows desktop app. No cloud, no API keys.</p>
+        <p><sub>Python · llama.cpp · Qwen2.5-Coder</sub></p>
+      </div>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <div style="display:flex;flex-direction:column;justify-content:space-between;height:190px;text-align:center">
+        <h3><a href="https://github.com/zaidaithammou/GTA-VI-ytm-rs-Radio">📻 GTA VI ytm-rs Radio</a></h3>
+        <p>A GTA VI mod that puts YouTube Music on the in-game radio wheel, streaming through the game's own audio with live song info and controller skips. Based on Wavestar.</p>
         <p><sub>Rust</sub></p>
       </div>
     </td>
